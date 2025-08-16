@@ -1,0 +1,33 @@
+{
+  "name": "langextract-js",
+  "version": "0.1.0",
+  "description": "JavaScript/TypeScript implementation of LangExtract: extract structured information from text using LLMs.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint src --ext .ts",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/code4mani/langextract-js.git"
+  },
+  "keywords": [
+    "LLM",
+    "extraction",
+    "NLP",
+    "language model"
+  ],
+  "author": "",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@types/jest": "^29.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "typescript": "^5.9.2"
+  }
+}
